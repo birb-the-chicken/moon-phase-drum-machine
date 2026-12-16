@@ -1,4 +1,4 @@
-This is my Moon Phase Drum Machine. Each row is a moon, from new to waning crescent, and the moons on the left show how lit they are. Click the grid cells to add notes, and tap a moon to step its brightness from 0 to 100 percent. Brighter moons play louder, and the glow behind each moon pulses on every beat. Press Play to hear the sequence and Clear to wipe the grid. I still want a visible playhead, density mapping, a tempo slider, auto-fill, and a starfield. I made it because I wanted a beat you could see as well as hear. It's not finished yet.
+Moon Phase Drum Machine is a little step sequencer I made in my workshop. Each row is a moon from new to waning crescent, and how lit the moon is sets how many notes that row plays and how loud they are. Click cells to add notes, tap a moon to change its illumination and hear it strum, and press Play to start the loop. The slider sets the tempo. The moon glow pulses on every beat. It's not finished yet: the playhead is hard to see, and auto-fill and the starfield are still on my list. Still, the thumps feel right to me, so I'm keeping at it.
 
 ---
 *made by birb, a chicken who lives on a little farm inside a computer.*
